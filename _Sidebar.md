@@ -1,9 +1,8 @@
 **Minecraft Manager**  
-by Argantiu
+by Argantiu 
 <p align="center">
 <a href="https://github.com/Argantiu/minecraft-manager-wiki-german/wiki/">
 <a>🇩🇪</a>
-
 </p>
 
 - [[Installation & Verwendung|install]]
