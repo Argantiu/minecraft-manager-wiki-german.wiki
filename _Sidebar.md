@@ -7,5 +7,5 @@ by Argantiu
 - [[Erweiterungen|addons]]  
 
 <p align="center">
-<a href="https://github.com/Argantiu/minecraft-manager/wiki/">🇬🇧</
+<a href="https://github.com/Argantiu/minecraft-manager/wiki/" alt="Change to English">🇬🇧</
 </p>
