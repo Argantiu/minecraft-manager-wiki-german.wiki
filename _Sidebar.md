@@ -1,5 +1,5 @@
 **Minecraft Manager**  
-by Argantiu 
+von Argantiu 
 
 - [[Installation & Verwendung|install]]
 - [[Was ist das?|what-is-this]]
