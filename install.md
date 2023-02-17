@@ -38,5 +38,5 @@ Verwendung
 Hiermit kannst du den Server Starten, Stoppen oder Neustarten<br>
 <code>./main.sh <stop|start|restart> </code>
 
-Anything else will be just the help page ;)
+Alles andere wird nur die Hilfsseite aufrufen ;)
 </div>
