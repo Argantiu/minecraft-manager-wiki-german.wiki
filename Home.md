@@ -6,5 +6,9 @@ Willkommen beim Minecraft Server Manager Wiki!
 Du kannst hier alle informationen zum Manage System v3.5.0.0 bekommen.<br/><br><br>
   
 » <a href="https://github.com/Argantiu/minecraft-manager/wiki/">English wiki</a> «<br/>
+
 » <a href="https://github.com/Argantiu/minecraft-manager/issues">Melde Fehler & Weitere Ideen</a> «<br/>
+
 » <a href="https://github.com/Argantiu/minecraft-manager/tree/dev-v3/api/v3">Quellcode</a> «
+
+</div>
