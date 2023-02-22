@@ -3,7 +3,7 @@
 <h3>
 Willkommen beim Minecraft Server Manager Wiki!
 </h3>
-Du kannst hier alle informationen zum Manage System v3.5.0.0 bekommen.<br/><br>
+Du kannst hier alle informationen zum Manage System <img src="https://img.shields.io/badge/Beta%203.5.0.0-blue" /> bekommen.<br/><br>
   
 » <a href="https://github.com/Argantiu/minecraft-manager/wiki/">English wiki</a> «<br/>
 
