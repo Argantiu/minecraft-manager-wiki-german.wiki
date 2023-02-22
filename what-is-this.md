@@ -3,24 +3,23 @@
 Whatt dad?
 </h3>
 
-Mit diesen Scripts kannst du deinen Minecraft Server verwalten. These are scripts to manage a Minecraft server easy.
+Mit diesen Scripts kannst du deinen Minecraft Server ganz einfach verwalten.
 
 <h3>
-Why you should use it
+Warum du es nutzen solltest
 </h3>
 
-If you run a Minecraft server, you probably get issues by manage them or by updating the software manually.<br>
-With these scripts, it's probably solved.
+Wenn du einen Minecraft Server machen möchtes oder Besitzt, hast du meistens das Problem, dass du alles manuell machen musst.<br> Jedoch können dabei viele Fehler passieren<br> Damit dein Server sortiert und ordentlich bleibt, hilft dir dieses System.<br>
 
 ---
 <h3>
-What the scripts can do
+Was die Scripte machen können
 </h3>
 
-- You can set your own ram, that the minecraft server will use [[(view more)|features#set-your-ram]]
-- It can create lightweight backups and save them with date [[(view more)|features#backups]]
-- It updates any supported software automatically [[(view more)|features#updating-software]]
-- It can update Bedrock Edition connection plugins [[(view more)|features#bedrock-edition]]
-- You can configure everything like you want [[(view more)|features#configuring]]
-- It installs all things needed to work [[(view more)|features#dependencies]]
-- User friendly use
+- Du kannst selber festlegen wie viel Ram der Server nutzen soll [[(mehr dazu)|features#setzte-den-ram-fest]]
+- Die Scripte können eigenständig Backups mit Datum erstellen, die wenig Speicher benötigen [[(mehr dazu)|features#backups]]
+- Es kann jede unterstützte Software automatisch aktuallisieren [[(mehr dazu)|features#software-aktualisieren]]
+- Es kann Bedrock Edition Plugins aktuallisieren [[(mehr dazu)|features#bedrock-edition]]
+- Du kannst alles so konfiguieren wie du möchtest [[(mehr dazu)|features#konfiguieren]]
+- Es installiert alles was es braucht um zu arbeiten [[(mehr dazu)|features#tools]]
+- Nutzerfreundliche Verwendung
