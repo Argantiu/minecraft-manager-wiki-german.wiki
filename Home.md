@@ -3,7 +3,7 @@
 
 <p align="center">
 <img src="https://img.shields.io/badge/Latest%20Build-Beta%203.5.0.0-blue" />
-<img src="https://img.shields.io/github/downloads-pre/Argantiu/.github/v3.5.0.0/total?color=blue&label=Verwendet" />
+<img src="https://img.shields.io/github/downloads-pre/Argantiu/.github/v3.5.0.0/total?color=blue&label=Verwendungen" />
 </p>
 <h3>
 Willkommen beim Minecraft Server Manager Wiki!
